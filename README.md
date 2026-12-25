@@ -27,11 +27,11 @@ or stereo spread over more speakers.
 
 - **Any number of channels**, from stereo to 7.1 and more, with their names
 - **What goes out**: Dolby Atmos, DTS:X or plain sound, and which formats your TV or soundbar says it takes
-- **A speaker test**, one speaker at a time or all in a row
+- **A speaker test** with soft bells, one speaker at a time or all in a row
 
 ## Volumes at the taskbar
 
-- **Left click** on the icon: a slider for every device and every app. An app can be sent to another output.
+- **Left click** on the icon: your main device and the volume of every app. An arrow unfolds the other devices, and an app can be sent to another output.
 - **Right click**: switch between stereo, 5.1, Atmos or whatever else your device offers, and choose the default device and the one for calls.
 
 ## Every device in one place
@@ -46,13 +46,14 @@ Quality, audio enhancements, exclusive mode, balance, names, listening to a micr
 
 | | |
 | --- | --- |
-| **Loudness** | How loud it really is, in LUFS, the way streaming services and television measure it, and over the last ten minutes. |
+| **Loudness** | How loud it really is, in LUFS, the way streaming services and television measure it. |
+| **Level over time** | Peak, average and loudness of the last minute, ten minutes or hour, with a mark wherever it clipped. |
 | **Spectrum** | From the lowest bass to the highest treble, and where the highs stop: a sign of a compressed file. |
 | **Formats** | What Windows mixes in, what it sends to your device, the bitrate and the real sample rate. |
 | **Sound by app** | Which program makes the sound, each with a bar of its own. |
 | **Volume match** | How much louder one source is than another. |
 | **Two at once** | An output and your microphone, or any second device, side by side. |
-| **Over a game** | <kbd>Ctrl</kbd> + <kbd>F9</kbd> shows the bars over what you play. Clicks go through to the game. |
+| **Over a game** | <kbd>Ctrl</kbd> + <kbd>F9</kbd> shows the bars over what you play, in your meter style. Clicks go through to the game. |
 
 ## Make it yours
 
